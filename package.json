@@ -1,0 +1,20 @@
+{
+  "name": "puppy-playdate-meetup",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Puppy Playdate Meetup — CS571 Final Web Project (Bonbon Yang & Curtis Xu)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
+}
